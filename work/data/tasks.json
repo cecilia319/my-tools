@@ -579,10 +579,10 @@
    "duration": "long",
    "content": "本周完成团省委12355方案（周三提醒）",
    "lead": "陈思然",
-   "updatedAt": "2026-11-28T17:58:00Z",
-   "progressNote": "2026-11-28 输出SaaS平台二次开发新方案（一次性报价30万），客户反馈仍偏高，已升级AI研究院叶总，待下周答复",
+   "updatedAt": "2026-12-03T10:30:00Z",
+   "progressNote": "12-02 demo演示版功能与客户初步交流获初步认可，客户提出改进意见，约下次进一步交流（下周完成）",
    "createdAt": "2026-09-14T02:41:36Z",
-   "deadline": "2026-12-04",
+   "deadline": "2026-12-11",
    "milestones": [
     {
      "id": "tsw_ms1",
@@ -1474,6 +1474,44 @@
    "board": "customer:s-nongda",
    "progressNote": "信创包3（306万）答疑推进中，与TA私有化为两独立项目分行表述；原11-13节点延期",
    "updatedAt": "2026-11-28T17:58:00Z"
+  },
+  {
+   "id": "nongda_ai_20261202",
+   "category": "customer",
+   "remindTime": "",
+   "reminded": false,
+   "name": "农大人工智能学院项目（需求分析与硬件选型）",
+   "completedAt": "",
+   "status": "in_progress",
+   "duration": "temp",
+   "content": "预公告功能要求与学校教研需求匹配；MaaS/海峡之光/token hub可复制性论证；四厂家硬件询价与品牌型号选型",
+   "lead": "陈思然",
+   "updatedAt": "2026-12-03T10:30:00Z",
+   "progressNote": "11.30-12.2 已完成需求分析与MaaS可复制性探讨；12-02完成华为、通服等四厂家硬件询价与品牌型号选型",
+   "createdAt": "2026-12-03T10:30:00Z",
+   "deadline": "2026-12-11",
+   "milestones": [
+    {
+     "id": "ms-nda-1",
+     "date": "2026-12-02",
+     "desc": "需求分析+预公告功能匹配",
+     "completed": true
+    },
+    {
+     "id": "ms-nda-2",
+     "date": "2026-12-02",
+     "desc": "四厂家硬件询价与品牌型号选型",
+     "completed": true
+    },
+    {
+     "id": "ms-nda-3",
+     "date": "2026-12-11",
+     "desc": "MaaS可复制性结论与预公告响应准备",
+     "completed": false
+    }
+   ],
+   "done_note": "",
+   "board": "customer:s-nongda"
   }
  ],
  "logs": [

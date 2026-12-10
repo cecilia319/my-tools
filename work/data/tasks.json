@@ -883,8 +883,8 @@
    "duration": "long",
    "content": "主线：TA私有化部署——对接FDE配合调整给客户的方案，本周内出建议书；卡点：先进制造学院福富支撑的学校预算未明确，牵头待定（院长或徐戈）",
    "lead": "",
-   "updatedAt": "2026-11-28T17:58:00Z",
-   "progressNote": "11-24战略合作协议签署；TA私有化方案获客户认可（AA全栈）；算力裸金属/大模型部署建议输出；与福州公司确认商务模式口径",
+   "updatedAt": "2026-12-10T09:45:00Z",
+   "progressNote": "11-24战略合作协议签署；TA私有化方案获客户认可（AA全栈）；算力裸金属/大模型部署建议输出；与福州公司确认商务模式口径；TA配置推进中",
    "createdAt": "2026-10-21T14:30:00",
    "deadline": "2026-12-31",
    "milestones": [
@@ -1208,8 +1208,8 @@
    "duration": "temp",
    "content": "配合巡考项目验收材料提供等，用于业务受理",
    "lead": "",
-   "updatedAt": "2026-11-28T17:58:00Z",
-   "progressNote": "2026-11转入新增需求补充协议与第三次考试准备；验收材料配合待命",
+   "updatedAt": "2026-12-10T09:45:00Z",
+   "progressNote": "完成二期入收与三年收款计划调整并与财务达成一致；合作方结算交付协调；Aone、服务器等各环节问题协调",
    "createdAt": "2026-10-22T10:00:00",
    "deadline": "",
    "milestones": [],
@@ -1486,8 +1486,8 @@
    "duration": "temp",
    "content": "预公告功能要求与学校教研需求匹配；MaaS/海峡之光/token hub可复制性论证；四厂家硬件询价与品牌型号选型",
    "lead": "陈思然",
-   "updatedAt": "2026-12-03T10:30:00Z",
-   "progressNote": "11.30-12.2 已完成需求分析与MaaS可复制性探讨；12-02完成华为、通服等四厂家硬件询价与品牌型号选型",
+   "updatedAt": "2026-12-10T09:45:00Z",
+   "progressNote": "本周二走访农大信息中心介绍算力平台与MaaS产品；建立问题跟踪表（腾讯文档20261209，22项）跟踪推进",
    "createdAt": "2026-12-03T10:30:00Z",
    "deadline": "2026-12-11",
    "milestones": [
@@ -1512,6 +1512,136 @@
    ],
    "done_note": "",
    "board": "customer:s-nongda"
+  },
+  {
+   "id": "nongda_tracker_1210",
+   "name": "农大算力平台问题跟踪（7类22项）",
+   "board": "customer:s-nongda",
+   "status": "in_progress",
+   "deadline": "2026-12-12",
+   "progressNote": "腾讯文档 https://docs.qq.com/sheet/DQmNPdGNYemVTWEJm ；优先5项本周推进（资产可视/大屏/TokenHub/长乐专区/机房）",
+   "milestones": [
+    {
+     "id": "ms-nt1",
+     "date": "2026-12-12",
+     "desc": "优先项（施/小min/叶青/中台/通服）落地",
+     "completed": false
+    }
+   ],
+   "category": "L3",
+   "remindTime": "",
+   "reminded": false,
+   "completedAt": "",
+   "duration": "temp",
+   "content": "腾讯文档 https://docs.qq.com/sheet/DQmNPdGNYemVTWEJm ；优先5项本周推进（资产可视/大屏/TokenHub/长乐专区/机房）",
+   "lead": "陈思然",
+   "createdAt": "2026-12-10T09:45:00Z",
+   "updatedAt": "2026-12-10T09:45:00Z",
+   "done_note": ""
+  },
+  {
+   "id": "shusuan_sr_1210",
+   "name": "数算一体化平台售前评审三件套收口",
+   "board": "product:p-shusuan",
+   "status": "in_progress",
+   "deadline": "2026-12-12",
+   "progressNote": "与中台/采购/财务多轮修改，本周内完成全部修改、三件套完成",
+   "milestones": [
+    {
+     "id": "ms-ss1",
+     "date": "2026-12-12",
+     "desc": "全部修改完成+三件套定稿",
+     "completed": false
+    }
+   ],
+   "category": "product",
+   "remindTime": "",
+   "reminded": false,
+   "completedAt": "",
+   "duration": "temp",
+   "content": "与中台/采购/财务多轮修改，本周内完成全部修改、三件套完成",
+   "lead": "陈思然",
+   "createdAt": "2026-12-10T09:45:00Z",
+   "updatedAt": "2026-12-10T09:45:00Z",
+   "done_note": ""
+  },
+  {
+   "id": "shusuan_biz_1210",
+   "name": "数算后向商务与数研遴选",
+   "board": "product:p-shusuan",
+   "status": "pending",
+   "deadline": "2026-12-19",
+   "progressNote": "合同修改启动；服务与采购事项启动；下周启动数研合作伙伴遴选",
+   "milestones": [
+    {
+     "id": "ms-sb1",
+     "date": "2026-12-19",
+     "desc": "合同修改定稿+遴选启动",
+     "completed": false
+    }
+   ],
+   "category": "product",
+   "remindTime": "",
+   "reminded": false,
+   "completedAt": "",
+   "duration": "temp",
+   "content": "合同修改启动；服务与采购事项启动；下周启动数研合作伙伴遴选",
+   "lead": "陈思然",
+   "createdAt": "2026-12-10T09:45:00Z",
+   "updatedAt": "2026-12-10T09:45:00Z",
+   "done_note": ""
+  },
+  {
+   "id": "jimei_nanyang_1210",
+   "name": "集美大学TA培训与南洋学院讲座",
+   "board": "product:p-teleagent",
+   "status": "in_progress",
+   "deadline": "2026-12-19",
+   "progressNote": "代金券流程申请、南洋需求与初步课件、讲师沟通、厦门培训环节对接",
+   "milestones": [
+    {
+     "id": "ms-jn1",
+     "date": "2026-12-19",
+     "desc": "课件定稿+培训落地",
+     "completed": false
+    }
+   ],
+   "category": "product",
+   "remindTime": "",
+   "reminded": false,
+   "completedAt": "",
+   "duration": "temp",
+   "content": "代金券流程申请、南洋需求与初步课件、讲师沟通、厦门培训环节对接",
+   "lead": "陈思然",
+   "createdAt": "2026-12-10T09:45:00Z",
+   "updatedAt": "2026-12-10T09:45:00Z",
+   "done_note": ""
+  },
+  {
+   "id": "jc_ta_issues_1210",
+   "name": "警察学院TA问题清单跟踪",
+   "board": "customer:s-police",
+   "status": "in_progress",
+   "deadline": "2026-12-19",
+   "progressNote": "问题清单逐项协调闭环",
+   "milestones": [
+    {
+     "id": "ms-jt1",
+     "date": "2026-12-19",
+     "desc": "问题清单闭环",
+     "completed": false
+    }
+   ],
+   "category": "L3",
+   "remindTime": "",
+   "reminded": false,
+   "completedAt": "",
+   "duration": "temp",
+   "content": "问题清单逐项协调闭环",
+   "lead": "陈思然",
+   "createdAt": "2026-12-10T09:45:00Z",
+   "updatedAt": "2026-12-10T09:45:00Z",
+   "done_note": ""
   }
  ],
  "logs": [

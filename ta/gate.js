@@ -4,8 +4,8 @@
  */
 (function () {
   var CFG = {
-    ver: "V202612100850",        // 密码版本（每日轮换时更新）
-    hash: "c7ad4580a5717907b5d16f42c13711910bf58c07bc89febda270b6a746cc3468",       // SHA-256(salt + password) 十六进制
+    ver: "V202612120850",        // 密码版本（每日轮换时更新）
+    hash: "f7a84108c81050f362b9a313ac2b03781bac84ffde8b6c3ff50cb0ad8ceff277",       // SHA-256(salt + password) 十六进制
     salt: "cecilia@my-tools",
     mail: "1091773@qq.com",
     key: "cec_gate_v1"

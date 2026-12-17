@@ -1575,12 +1575,12 @@
    "name": "数算后向商务与数研遴选",
    "board": "product:p-shusuan",
    "status": "pending",
-   "deadline": "2026-12-19",
+   "deadline": "2026-12-26",
    "progressNote": "后向技术方案初稿完成待修改；下周推进前向客户CRM建档与客户合同修改；数研遴选与框架挂网按原计划",
    "milestones": [
     {
      "id": "ms-sb1",
-     "date": "2026-12-19",
+     "date": "2026-12-26",
      "desc": "合同修改定稿+遴选启动",
      "completed": false
     }
@@ -1593,7 +1593,7 @@
    "content": "合同修改启动；服务与采购事项启动；下周启动数研合作伙伴遴选",
    "lead": "陈思然",
    "createdAt": "2026-12-10T09:45:00Z",
-   "updatedAt": "2026-12-17T17:40:34Z",
+   "updatedAt": "2026-12-17T17:44:40Z",
    "done_note": ""
   },
   {

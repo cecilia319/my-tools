@@ -570,6 +570,11 @@
      "time": "2026-09-14T02:41:36Z",
      "status": "in_progress",
      "note": "创建任务"
+    },
+    {
+     "time": "2026-12-17T17:40:34Z",
+     "status": "in_progress",
+     "note": "两稿方案交付客户，待下周定价回复"
     }
    ],
    "reminded": false,
@@ -579,10 +584,10 @@
    "duration": "long",
    "content": "本周完成团省委12355方案（周三提醒）",
    "lead": "陈思然",
-   "updatedAt": "2026-12-10T10:05:00Z",
-   "progressNote": "多波次与客户老师沟通；与福富沟通方案实现与商务报价；本周采用询价或推动降价路径推进价格决策",
+   "updatedAt": "2026-12-17T17:40:34Z",
+   "progressNote": "两稿方案（1216公文版、1217版）已交付客户；客户下周完成定价后回复，按回复口径定稿方案与商务",
    "createdAt": "2026-09-14T02:41:36Z",
-   "deadline": "2026-12-12",
+   "deadline": "2026-12-26",
    "milestones": [
     {
      "id": "tsw_ms1",
@@ -1571,7 +1576,7 @@
    "board": "product:p-shusuan",
    "status": "pending",
    "deadline": "2026-12-19",
-   "progressNote": "合同修改启动；服务与采购事项启动；下周启动数研合作伙伴遴选",
+   "progressNote": "后向技术方案初稿完成待修改；下周推进前向客户CRM建档与客户合同修改；数研遴选与框架挂网按原计划",
    "milestones": [
     {
      "id": "ms-sb1",
@@ -1588,7 +1593,7 @@
    "content": "合同修改启动；服务与采购事项启动；下周启动数研合作伙伴遴选",
    "lead": "陈思然",
    "createdAt": "2026-12-10T09:45:00Z",
-   "updatedAt": "2026-12-10T09:45:00Z",
+   "updatedAt": "2026-12-17T17:40:34Z",
    "done_note": ""
   },
   {
@@ -1642,6 +1647,70 @@
    "createdAt": "2026-12-10T09:45:00Z",
    "updatedAt": "2026-12-10T09:45:00Z",
    "done_note": ""
+  },
+  {
+   "id": "sy_tsp_mod_1217",
+   "name": "数研后向技术方案修改",
+   "board": "product:p-shusuan",
+   "status": "pending",
+   "deadline": "2026-12-26",
+   "progressNote": "后向技术方案初稿已完成，下周修改完善后提交",
+   "milestones": [
+    {
+     "id": "ms-sy_tsp_mod_1217",
+     "date": "2026-12-26",
+     "desc": "技术方案修改定稿",
+     "completed": false
+    }
+   ],
+   "category": "product",
+   "remindTime": "",
+   "reminded": false,
+   "completedAt": "",
+   "duration": "temp",
+   "content": "修改数研院项目后向技术方案并定稿",
+   "lead": "陈思然",
+   "createdAt": "2026-12-17T17:40:34Z",
+   "updatedAt": "2026-12-17T17:40:34Z",
+   "history": [
+    {
+     "time": "2026-12-17T17:40:34Z",
+     "status": "pending",
+     "note": "创建任务"
+    }
+   ]
+  },
+  {
+   "id": "sy_crm_1217",
+   "name": "前向客户CRM建档协调",
+   "board": "product:p-shusuan",
+   "status": "pending",
+   "deadline": "2026-12-26",
+   "progressNote": "协调前向客户完成CRM建档，同步推进客户合同修改",
+   "milestones": [
+    {
+     "id": "ms-sy_crm_1217",
+     "date": "2026-12-26",
+     "desc": "CRM建档完成+合同修改推进",
+     "completed": false
+    }
+   ],
+   "category": "product",
+   "remindTime": "",
+   "reminded": false,
+   "completedAt": "",
+   "duration": "temp",
+   "content": "协调前向客户在CRM建档；推动客户合同修改落地",
+   "lead": "陈思然",
+   "createdAt": "2026-12-17T17:40:34Z",
+   "updatedAt": "2026-12-17T17:40:34Z",
+   "history": [
+    {
+     "time": "2026-12-17T17:40:34Z",
+     "status": "pending",
+     "note": "创建任务"
+    }
+   ]
   }
  ],
  "logs": [

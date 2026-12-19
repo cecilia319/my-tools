@@ -1548,7 +1548,7 @@
    "id": "shusuan_sr_1210",
    "name": "数算一体化平台售前评审三件套收口",
    "board": "product:p-shusuan",
-   "status": "in_progress",
+   "status": "completed",
    "deadline": "2026-12-12",
    "progressNote": "与中台/采购/财务多轮修改，本周内完成全部修改、三件套完成",
    "milestones": [
@@ -1556,19 +1556,19 @@
      "id": "ms-ss1",
      "date": "2026-12-12",
      "desc": "全部修改完成+三件套定稿",
-     "completed": false
+     "completed": true
     }
    ],
    "category": "product",
    "remindTime": "",
    "reminded": false,
-   "completedAt": "",
+   "completedAt": "2026-12-16",
    "duration": "temp",
    "content": "与中台/采购/财务多轮修改，本周内完成全部修改、三件套完成",
    "lead": "陈思然",
    "createdAt": "2026-12-10T09:45:00Z",
    "updatedAt": "2026-12-10T09:45:00Z",
-   "done_note": ""
+   "done_note": "售前评审报告与两张表按中台/采购/财务意见多轮修订并于12-16完成收口（财务改20261207c终版）"
   },
   {
    "id": "shusuan_biz_1210",
@@ -1601,7 +1601,7 @@
    "name": "集美大学TA培训与南洋学院讲座",
    "board": "product:p-teleagent",
    "status": "in_progress",
-   "deadline": "2026-12-19",
+   "deadline": "2026-12-26",
    "progressNote": "代金券流程申请、南洋需求与初步课件、讲师沟通、厦门培训环节对接",
    "milestones": [
     {
@@ -1627,7 +1627,7 @@
    "name": "警察学院TA问题清单跟踪",
    "board": "customer:s-police",
    "status": "in_progress",
-   "deadline": "2026-12-19",
+   "deadline": "2026-12-26",
    "progressNote": "问题清单逐项协调闭环",
    "milestones": [
     {

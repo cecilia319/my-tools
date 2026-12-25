@@ -584,10 +584,10 @@
    "duration": "long",
    "content": "本周完成团省委12355方案（周三提醒）",
    "lead": "陈思然",
-   "updatedAt": "2026-12-17T17:40:34Z",
+   "updatedAt": "2026-12-25T08:30:00Z",
    "progressNote": "两稿方案（1216公文版、1217版）已交付客户；客户下周完成定价后回复，按回复口径定稿方案与商务",
    "createdAt": "2026-09-14T02:41:36Z",
-   "deadline": "2026-12-26",
+   "deadline": "2026-12-31",
    "milestones": [
     {
      "id": "tsw_ms1",
@@ -1523,12 +1523,12 @@
    "name": "农大算力平台问题跟踪（7类22项）",
    "board": "customer:s-nongda",
    "status": "in_progress",
-   "deadline": "2026-12-12",
+   "deadline": "2026-12-31",
    "progressNote": "腾讯文档 https://docs.qq.com/sheet/DQmNPdGNYemVTWEJm ；优先5项本周推进（资产可视/大屏/TokenHub/长乐专区/机房）",
    "milestones": [
     {
      "id": "ms-nt1",
-     "date": "2026-12-12",
+     "date": "2026-12-31",
      "desc": "优先项（施/小min/叶青/中台/通服）落地",
      "completed": false
     }
@@ -1541,7 +1541,7 @@
    "content": "腾讯文档 https://docs.qq.com/sheet/DQmNPdGNYemVTWEJm ；优先5项本周推进（资产可视/大屏/TokenHub/长乐专区/机房）",
    "lead": "陈思然",
    "createdAt": "2026-12-10T09:45:00Z",
-   "updatedAt": "2026-12-10T09:45:00Z",
+   "updatedAt": "2026-12-25T08:30:00Z",
    "done_note": ""
   },
   {
@@ -1575,12 +1575,12 @@
    "name": "数算后向商务与数研遴选",
    "board": "product:p-shusuan",
    "status": "pending",
-   "deadline": "2026-12-26",
-   "progressNote": "后向技术方案初稿完成待修改；下周推进前向客户CRM建档与客户合同修改；数研遴选与框架挂网按原计划",
+   "deadline": "2026-12-31",
+   "progressNote": "后向技术方案初稿完成待修改，技术规范书已修订（12-25）；下周发出遴选邀请并回收三家报价；前向客户CRM建档与客户合同修改",
    "milestones": [
     {
      "id": "ms-sb1",
-     "date": "2026-12-26",
+     "date": "2026-12-31",
      "desc": "合同修改定稿+遴选启动",
      "completed": false
     }
@@ -1593,7 +1593,7 @@
    "content": "合同修改启动；服务与采购事项启动；下周启动数研合作伙伴遴选",
    "lead": "陈思然",
    "createdAt": "2026-12-10T09:45:00Z",
-   "updatedAt": "2026-12-17T17:44:40Z",
+   "updatedAt": "2026-12-25T08:30:00Z",
    "done_note": ""
   },
   {
@@ -1601,12 +1601,12 @@
    "name": "集美大学TA培训与南洋学院讲座",
    "board": "product:p-teleagent",
    "status": "in_progress",
-   "deadline": "2026-12-26",
+   "deadline": "2026-12-30",
    "progressNote": "代金券流程申请、南洋需求与初步课件、讲师沟通、厦门培训环节对接",
    "milestones": [
     {
      "id": "ms-jn1",
-     "date": "2026-12-19",
+     "date": "2026-12-30",
      "desc": "课件定稿+培训落地",
      "completed": false
     }
@@ -1619,7 +1619,7 @@
    "content": "代金券流程申请、南洋需求与初步课件、讲师沟通、厦门培训环节对接",
    "lead": "陈思然",
    "createdAt": "2026-12-10T09:45:00Z",
-   "updatedAt": "2026-12-10T09:45:00Z",
+   "updatedAt": "2026-12-25T08:30:00Z",
    "done_note": ""
   },
   {
@@ -1627,12 +1627,12 @@
    "name": "警察学院TA问题清单跟踪",
    "board": "customer:s-police",
    "status": "in_progress",
-   "deadline": "2026-12-26",
+   "deadline": "2026-12-31",
    "progressNote": "问题清单逐项协调闭环",
    "milestones": [
     {
      "id": "ms-jt1",
-     "date": "2026-12-19",
+     "date": "2026-12-31",
      "desc": "问题清单闭环",
      "completed": false
     }
@@ -1645,7 +1645,7 @@
    "content": "问题清单逐项协调闭环",
    "lead": "陈思然",
    "createdAt": "2026-12-10T09:45:00Z",
-   "updatedAt": "2026-12-10T09:45:00Z",
+   "updatedAt": "2026-12-25T08:30:00Z",
    "done_note": ""
   },
   {
@@ -1653,12 +1653,12 @@
    "name": "数研后向技术方案修改",
    "board": "product:p-shusuan",
    "status": "pending",
-   "deadline": "2026-12-26",
-   "progressNote": "后向技术方案初稿已完成，下周修改完善后提交",
+   "deadline": "2026-12-30",
+   "progressNote": "后向技术方案初稿已完成，技术规范书已修订；下周修改完善技术方案后提交",
    "milestones": [
     {
      "id": "ms-sy_tsp_mod_1217",
-     "date": "2026-12-26",
+     "date": "2026-12-30",
      "desc": "技术方案修改定稿",
      "completed": false
     }
@@ -1671,7 +1671,7 @@
    "content": "修改数研院项目后向技术方案并定稿",
    "lead": "陈思然",
    "createdAt": "2026-12-17T17:40:34Z",
-   "updatedAt": "2026-12-17T17:40:34Z",
+   "updatedAt": "2026-12-25T08:30:00Z",
    "history": [
     {
      "time": "2026-12-17T17:40:34Z",
@@ -1685,12 +1685,12 @@
    "name": "前向客户CRM建档协调",
    "board": "product:p-shusuan",
    "status": "pending",
-   "deadline": "2026-12-26",
+   "deadline": "2026-12-31",
    "progressNote": "协调前向客户完成CRM建档，同步推进客户合同修改",
    "milestones": [
     {
      "id": "ms-sy_crm_1217",
-     "date": "2026-12-26",
+     "date": "2026-12-31",
      "desc": "CRM建档完成+合同修改推进",
      "completed": false
     }
@@ -1703,7 +1703,7 @@
    "content": "协调前向客户在CRM建档；推动客户合同修改落地",
    "lead": "陈思然",
    "createdAt": "2026-12-17T17:40:34Z",
-   "updatedAt": "2026-12-17T17:40:34Z",
+   "updatedAt": "2026-12-25T08:30:00Z",
    "history": [
     {
      "time": "2026-12-17T17:40:34Z",
